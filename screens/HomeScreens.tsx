@@ -8,7 +8,7 @@ const HomeScreens = () => {
   useEffect(() => {
     if (data !== null) return;
     setIsLoading(true);
-    fetch("http://localhost:3000/") // Example URL
+    fetch("http://localhost:3000/")
       .then(response => response.json())
       .then(json => {
         setIsLoading(false);
